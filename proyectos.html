@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio de Val Ferrer, diseñadora gráfica y digital en Barranquilla, Colombia.">
+<title>Proyectos · Val Ferrer</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F5FE0}a:hover{color:#15131A}
+</style>
+</helmet>
+<div style="background: #FFFFFF; color: #15131A; font-family: 'DM Sans', sans-serif; overflow-x: clip">
+
+  <div style="position: sticky; top: 0; z-index: 40; background: #FFFFFFE0; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid #15131A14">
+  <nav aria-label="Principal" style="max-width: 1280px; margin: 0 auto; padding: 14px clamp(20px, 5vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
+    <a href="index.html" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.04em; color: #15131A; text-decoration: none">val<span style="color: {{violeta}}">.</span>ferrer</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px">
+      <sc-for list="{{areas}}" as="a" hint-placeholder-count="4">
+        <a href="#{{a.id}}" style="padding: 10px 18px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: {{a.c}}; color: {{a.on}}; text-decoration: none; font-size: 14px; font-weight: 600">{{a.t}}</a>
+      </sc-for>
+    </div>
+  </nav>
+  </div>
+
+  <header style="max-width: 1280px; margin: 0 auto; padding: 48px clamp(20px, 5vw, 48px) 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+    <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #625F6B">~/escritorio-de-val/proyectos</span>
+    <h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(3.5rem, 9vw, 7rem); letter-spacing: -0.05em; line-height: 0.95">mis <span style="position: relative; display: inline-block; background: {{seleccion}}; padding: 0 12px">proyectos<span aria-hidden="true" style="position: absolute; left: -3px; top: -10px; bottom: 0; width: 4px; background: {{azul}}"></span><span aria-hidden="true" style="position: absolute; left: -8px; top: -18px; width: 14px; height: 14px; border-radius: 50%; background: {{azul}}"></span><span aria-hidden="true" style="position: absolute; right: -3px; top: 0; bottom: -10px; width: 4px; background: {{azul}}"></span><span aria-hidden="true" style="position: absolute; right: -8px; bottom: -18px; width: 14px; height: 14px; border-radius: 50%; background: {{azul}}"></span></span></h1>
+    <p style="margin: 0; font-size: 1.15rem; line-height: 1.55; max-width: 40rem">Campañas, material P.O.P., piezas digitales y comunicación interna que he diseñado para marcas de servicios, juegos y pagos.</p>
+  </header>
+
+  <sc-for list="{{areas}}" as="a" hint-placeholder-count="4">
+    <section id="{{a.id}}" style="scroll-margin-top: 96px; max-width: 1280px; margin: 0 auto; padding: 56px clamp(20px, 5vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #15131A; padding-bottom: 16px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #625F6B">({{a.n}})</span>
+          <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.25rem, 5vw, 3.75rem); letter-spacing: -0.04em; line-height: 1"><span style="background: {{a.c}}; color: {{a.on}}; padding: 0 10px; border-radius: 10px">{{a.t}}</span></h2>
+        </div>
+        <span style="font-size: 1rem; line-height: 1.5; max-width: 30rem; color: #3A3842">{{a.d}}</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 28px">
+        <sc-for list="{{a.items}}" as="p" hint-placeholder-count="3">
+          <article style="grid-column: {{p.span}}; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; border: 1px solid #15131A1F; background: #FFFFFF; transform: rotate({{p.r}}); box-shadow: 0 10px 30px #15131A12">
+            <span style="display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: #F1F0F4"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF5F57"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #28C840"></span><span style="flex: 1; text-align: center; font-family: 'Space Mono', monospace; font-size: 11px">{{p.file}}</span></span>
+            <span style="display: block; height: {{p.h}}; background: #F1F0F4; overflow: hidden; padding: 12px; box-sizing: border-box"><img src="{{p.img}}" alt="{{p.alt}}" style="width: 100%; height: 100%; object-fit: contain; display: block"></span>
+            <span style="padding: 16px; display: flex; flex-direction: column; gap: 6px">
+              <strong style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.35rem; letter-spacing: -0.02em">{{p.name}}</strong>
+              <span style="font-size: 14px; line-height: 1.5; color: #3A3842">{{p.line}}</span>
+              <span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #625F6B">{{p.meta}}</span>
+            </span>
+          </article>
+        </sc-for>
+      </div>
+      <sc-if value="{{a.hasMore}}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+          <span style="font-size: 14px; color: #625F6B">También en esta carpeta:</span>
+          <sc-for list="{{a.more}}" as="m" hint-placeholder-count="3">
+            <span style="padding: 6px 12px; border-radius: 999px; border: 1.5px solid #15131A; font-size: 13px">{{m.t}}</span>
+          </sc-for>
+        </div>
+      </sc-if>
+    </section>
+  </sc-for>
+
+  <section style="max-width: 1280px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 48px) 96px; box-sizing: border-box">
+    <div style="border: 2px dashed #15131A40; border-radius: 24px; padding: 28px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+      <strong style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.4rem; margin-right: 8px">próximamente</strong>
+      <span style="padding: 6px 14px; border-radius: 6px; background: {{lima}}; font-size: 14px; font-weight: 600">branding</span>
+      <span style="padding: 6px 14px; border-radius: 6px; background: {{coral}}; font-size: 14px; font-weight: 600">empaques</span>
+      <span style="padding: 6px 14px; border-radius: 6px; background: {{rosa}}; font-size: 14px; font-weight: 600">papelería</span>
+      <span style="padding: 6px 14px; border-radius: 6px; background: #15131A; color: #FFFFFF; font-size: 14px; font-weight: 600">informes corporativos</span>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"azul":{"editor":"color","default":"#1F5FE0","section":"Colores"},"seleccion":{"editor":"color","default":"#CFE1FF","section":"Colores"},"violeta":{"editor":"color","default":"#5B2EFF","section":"Acentos"},"coral":{"editor":"color","default":"#FF5B3A","section":"Acentos"},"rosa":{"editor":"color","default":"#FF8FD1","section":"Acentos"},"lima":{"editor":"color","default":"#D4F53C","section":"Acentos"},"$preview":{"width":1440,"height":5200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const violeta = this.props.violeta ?? '#5B2EFF';
+    const coral = this.props.coral ?? '#FF5B3A';
+    const rosa = this.props.rosa ?? '#FF8FD1';
+    const lima = this.props.lima ?? '#D4F53C';
+    const azul = this.props.azul ?? '#1F5FE0';
+    const seleccion = this.props.seleccion ?? '#CFE1FF';
+    const T = '#15131A';
+    const it = (o) => ({ span: 'auto', h: '26rem', pos: 'top', r: '0deg', ...o });
+    return {
+      violeta, coral, rosa, lima, azul, seleccion,
+      areas: [
+        { id: 'redes', n: '01', t: 'redes y campañas', c: rosa, on: T,
+          d: 'Key visuals, posts, stories y pauta digital para lanzamientos, promociones y campañas CRM.',
+          items: [
+            it({ r: '-1deg', file: 'estrena_app_iphone.png', img: 'img/78f2551448e6caaf5e392b26d5212da6.jpg', pos: 'center', alt: 'Post Estrena APP y iPhone con SuperGiros', name: 'Estrena APP & iPhone', line: 'Campaña para impulsar descargas y registros en la nueva app.', meta: 'post · story · b2chat' }),
+            it({ r: '1deg', file: 'gafas_mundialistas.png', img: 'img/677d0fc255552a27ac100bb84ed2ea14.jpg', alt: 'Key visual Gafas Mundialistas SuperGiros y BetPlay', name: 'Gafas Mundialistas', line: 'Key visual de promoción mundialista en alianza con BetPlay.', meta: 'key visual · adaptaciones · pptx' }),
+            it({ r: '-0.5deg', file: 'crm_beneficios.png', img: 'img/3d41177008cb5db237dc366d2adea1b0.jpg', alt: 'Story Tu llave para ganar es registrar', name: 'Beneficios SuperGiros', line: 'Campaña CRM para motivar el registro de clientes.', meta: 'serie de 7 piezas + camiseta' }),
+            it({ r: '0.5deg', file: 'pauta_baloto_2026.png', img: 'img/620c1bf6a8a9e3c9c25f845bf0eafb42.jpg', alt: 'Pieza Jugar Baloto desde la APP SuperGiros', name: 'Pauta 2026 · Baloto', line: 'Contenido de pauta para jugar desde la app.', meta: 'baloto · miloto · betplay' }),
+            it({ r: '-1deg', file: 'regreso_a_clases.png', img: 'img/dd1d27b69dad5b232bafeb69681cc5cb.jpg', alt: 'Story Regreso a clases SuperGiros y Tropicana', name: 'Regreso a clases', line: 'Campaña de temporada en alianza con emisora local.', meta: 'story · post' })
+          ],
+          hasMore: true, more: [{ t: 'Corre como el viento' }, { t: 'CRM Navidad' }, { t: 'Halloween premios' }, { t: 'B2Chat Superastro' }, { t: 'Betplay Junior' }, { t: 'Se solicita asesor' }, { t: 'Cashback' }] },
+        { id: 'pop', n: '02', t: 'material p.o.p.', c: coral, on: T,
+          d: 'Piezas para punto de venta: afiches, volantes, pasacalles y material de activación.',
+          items: [
+            it({ r: '1deg', file: 'volante_jugada_ganadora.jpg', img: 'img/06a7cda709822114aa5aedaf14e92dd9.jpg', pos: 'top', alt: 'Volante La Jugada Ganadora de SuperGiros', name: 'La Jugada Ganadora', line: 'Volante con la mecánica, aliados y premios de la campaña mundialista.', meta: 'volante · impreso' }),
+            it({ r: '-1deg', file: 'afiche_transmetro.png', img: 'img/ee70e10afa0de6185024bb0d08fcb321.jpg', pos: 'center', alt: 'Afiche Recargar Transmetro ahora te devuelve dinero', name: 'Recarga Transmetro', line: 'Afiche que explica el cashback en cuatro pasos.', meta: 'afiche · banner' }),
+            it({ r: '0.5deg', file: 'volante_transmetro.png', img: 'img/7ebc2801336697f34784bf3d7f6bfcdd.jpg', alt: 'Volante Muévete fácil en Barranquilla', name: 'Muévete fácil', line: 'Volante para recargas Transmetro y SIBUS desde la app.', meta: 'volante · 2 caras' }),
+            it({ span: '1 / -1', h: '13rem', r: '0deg', file: 'pasacalle_western_union.jpg', img: 'img/de1672cb332e20e7b801153c1115db4f.jpg', pos: 'center', alt: 'Pasacalle Envía y recibe giros internacionales Western Union', name: 'Pasacalle Western Union', line: 'Pieza de gran formato para fachada.', meta: 'gran formato' })
+          ],
+          hasMore: true, more: [{ t: 'Kikopad' }, { t: 'Bono plan de beneficios' }, { t: 'Bono simbólico Lotería de Boyacá' }, { t: 'Camiseta app' }, { t: 'Banco Mundo Mujer' }, { t: 'Red Total' }] },
+        { id: 'web', n: '03', t: 'web + seo', c: lima, on: T,
+          d: 'Landings y páginas para captar registros y postulaciones.',
+          items: [
+            it({ r: '-0.5deg', h: '26rem', file: 'landing_unete.pdf', img: 'img/7edb378116e888610a0cb75581ed47c2.jpg', alt: 'Landing Únete a la familia SuperGiros', name: 'Únete a la familia', line: 'Landing de reclutamiento de asesores con formulario y perfil.', meta: 'landing · formulario' })
+          ],
+          hasMore: true, more: [{ t: 'Landings CRM' }] },
+        { id: 'interna', n: '04', t: 'comunicación interna', c: azul, on: '#FFFFFF',
+          d: 'Campañas, incentivos e instructivos para el equipo comercial y los colaboradores.',
+          items: [
+            it({ span: 'span 2', h: '20rem', r: '-0.5deg', file: 'media_venta_comercial.pptx', img: 'img/9b5bef5e4f156d342ebedcd6bdb07005.jpg', pos: 'center', alt: 'Portada Llegó diciembre con el incentivo de la Media Venta Comercial', name: 'Media Venta Comercial', line: 'Campaña navideña de incentivos para el equipo comercial.', meta: 'presentación · piezas' }),
+            it({ r: '1deg', file: 'amigo_colocador.png', img: 'img/bbc28ec06e164adcc79b39eab84e4420.jpg', alt: 'Instructivo Amigo Colocador SuperGiros', name: 'Amigo Colocador', line: 'Instructivo paso a paso para la red de ventas.', meta: 'instructivo' }),
+            it({ r: '-1deg', file: 'ajustes_loterias.png', img: 'img/3399cc313b3d1bad1003fa8a1b09244b.jpg', alt: 'Pieza Ajustes en programación de loterías por festivo', name: 'Ajustes por festivo', line: 'Aviso al equipo comercial sobre cambios en loterías.', meta: 'aviso interno' })
+          ],
+          hasMore: true, more: [{ t: 'Instructivo vacaciones' }, { t: 'Instructivo Mi Tiquetera' }, { t: 'Super Flex' }, { t: 'Marco de fotos' }] }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

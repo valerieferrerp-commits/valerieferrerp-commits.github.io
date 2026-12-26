@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio de Val Ferrer, diseñadora gráfica y digital en Barranquilla, Colombia.">
+<title>Val Ferrer · Portafolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Space+Mono:wght@400;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-snap-type:y proximity}
+body{margin:0}
+a{color:#1F5FE0}a:hover{color:#15131A}
+@media (min-width: 1240px){.rejilla-indice{grid-template-columns:repeat(5, minmax(0, 1fr))!important}.rejilla-indice > .carpeta:nth-of-type(6){grid-column-start:2!important}}
+@media (max-width: 700px){
+.m-heronav{gap:6px!important}
+.m-heronav a{padding:8px 13px!important;min-height:40px!important;font-size:13px!important}
+.m-stage{min-height:21rem!important}
+.m-img{max-height:21rem!important}
+.m-h1title{margin-top:-15rem!important}
+.m-h1title h1{font-size:3.1rem!important}
+.m-h1title span{font-size:13px!important}
+.m-hola{font-size:.95rem!important;padding:6px 12px!important;top:auto!important;bottom:30%!important;left:4%!important}
+.m-circ{width:4.5rem!important;height:4.5rem!important;font-size:.72rem!important;top:auto!important;bottom:44%!important;right:5%!important}
+.m-deco{width:28px!important;height:28px!important}
+.m-dock{gap:6px!important;padding:8px!important;border-radius:18px!important}
+.m-dock > span{width:34px!important;height:34px!important;font-size:11px!important;border-radius:9px!important}
+.m-fnav{gap:2px!important;padding:4px!important}
+.m-fnav a{padding:7px 10px!important;min-height:36px!important;font-size:12px!important}
+section h2,#indice h2{font-size:2rem!important}
+#sobre-mi h2{font-size:2.2rem!important}
+.m-bio{font-size:.98rem!important}
+#sobre-mi strong{font-size:15px!important}
+#sobre-mi [style*="border-radius: 20px 20px"]{font-size:13px!important;padding:6px 12px!important}
+#sobre-mi [role="img"]{width:52px!important;height:52px!important}
+#sobre-mi [role="img"] svg{width:52px!important;height:52px!important}
+.rejilla-indice{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:10px!important;row-gap:18px!important}
+.rejilla-indice .carpeta{zoom:.78}
+.carpeta > span:last-child{font-size:1.05rem!important}
+.flecha{width:38px!important;height:38px!important;margin-top:-19px!important}
+#contacto h2{font-size:2.6rem!important}
+#contacto p{font-size:1rem!important}
+#contacto a{padding:10px 14px!important;min-height:40px!important;font-size:13px!important}
+.m-info{font-size:12px!important;gap:8px 16px!important}
+[aria-label="Mi escritorio"] > div[style*="left: 54%"]{left:auto!important;right:10px!important;top:58%!important}
+[aria-label="Mi escritorio"] > svg[style*="calc(54%"]{display:none}
+}
+@keyframes cinta{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.cinta-marcas{animation:cinta 38s linear infinite}
+.cinta-wrap:hover .cinta-marcas{animation-play-state:paused}
+.etapa{transition:transform .25s ease}
+.etapa:hover{transform:translateY(-6px) rotate(0deg)!important}
+@media (prefers-reduced-motion: reduce){.cinta-marcas{animation:none}}
+@media (max-width: 900px){.m-hdr-side{display:none!important}.m-hdr > div{justify-content:center!important;padding:10px 8px!important}}
+@media (max-width: 700px){.m-fnav{flex-wrap:nowrap!important}.m-fnav a{padding:6px 8px!important;font-size:11.5px!important;min-height:36px!important}.m-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.m-stats > div{padding:18px!important}.m-stats > div > span:first-child{font-size:2.4rem!important}.m-stats > div > span:last-child{font-size:13px!important}.m-cta a{padding:9px 14px!important;font-size:13px!important;min-height:40px!important}.m-cta{margin-top:12px!important}}
+.esc-carpetas .carpeta{zoom:.62;width:230px!important}
+@media (max-width: 900px){.esc-deco{display:none!important}.esc-titulo{position:static!important;padding:100px 20px 0}.esc-carpetas{position:static!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 8px;padding:24px 12px 40px}.esc-item{position:static!important;transform:none!important;display:flex;justify-content:center}.esc-carpetas .carpeta{zoom:.7}#indice{display:block!important}#carpeta-abierta{position:fixed!important;top:72px!important;max-height:calc(100vh - 90px)!important;z-index:60!important}.esc-velo{position:fixed!important;z-index:55!important}}
+.carpeta{transition:transform .28s cubic-bezier(.3,1.4,.5,1)}
+.carpeta:hover,.carpeta:focus-visible{transform:scale(1.07)}
+.carpeta .peek{transition:transform .28s ease}
+.carpeta:hover .peek{transform:translateY(-12px)}
+.flecha{transition:transform .2s ease, background .2s ease}
+.flecha:hover,.flecha:focus-visible{transform:scale(1.1);background:#15131A!important}
+.flecha:hover path,.flecha:focus-visible path{stroke:#FFFFFF}
+.tarjeta{transition:transform .25s ease, box-shadow .25s ease}
+.tarjeta:hover,.tarjeta:focus-visible{transform:translateY(-6px) rotate(0deg)!important;box-shadow:0 18px 40px #15131A26!important}
+@keyframes entrarPanel{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+.panel-carpeta{animation:entrarPanel .35s ease}
+.panel-caso{animation:entrarPanel .35s ease}
+@media (prefers-reduced-motion: reduce){.panel-carpeta,.panel-caso{animation:none}.tarjeta,.carpeta,.carpeta .peek{transition:none}}
+</style>
+</helmet>
+<div style="background: #FFFFFF; color: #15131A; font-family: 'DM Sans', sans-serif; overflow-x: clip">
+<div style="width: 100%; background: #FFFFFF">
+
+  <div class="m-hdr" style="position: sticky; top: 0; z-index: 40; height: 0">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px clamp(16px, 3vw, 40px); background: #FAFAF8CC; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid #15131A0F">
+      <a href="#inicio" class="m-hdr-side" style="flex: 1 1 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.04em; color: #15131A; text-decoration: none">val<span style="color: {{violeta}}">.</span>ferrer</a>
+      <nav aria-label="Menú flotante" class="m-fnav" style="display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: #EFEEF2E6; border: 1px solid #FFFFFF; box-shadow: inset 0 1px 2px #15131A0F, 0 8px 24px #15131A12">
+      <sc-for list="{{navItems}}" as="n" hint-placeholder-count="4">
+        <a href="{{n.href}}" onClick="{{n.pick}}" aria-current="{{n.current}}" style="padding: 10px 20px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: {{n.bg}}; color: {{n.fg}}; text-decoration: none; font-size: 15px; font-weight: {{n.fw}}; transition: background .2s ease, color .2s ease; box-shadow: {{n.sh}}">{{n.t}}</a>
+      </sc-for>
+      </nav>
+      <div class="m-hdr-side" style="flex: 1 1 0; display: flex; justify-content: flex-end; gap: 10px">
+        <a href="Valerie_Ferrer_CV.pdf" target="_blank" rel="noopener" download="Valerie_Ferrer_CV.pdf" style="padding: 11px 22px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: #FFFFFF; border: 1.5px solid #15131A1F; color: #15131A; text-decoration: none; font-size: 15px; font-weight: 600">Descargar CV</a>
+        <a href="#contacto" onClick="{{nav_contacto}}" style="padding: 11px 22px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; background: {{lima}}; color: #15131A; text-decoration: none; font-size: 15px; font-weight: 700">Hablemos ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <header id="inicio" style="position: relative; background: #E8E7EC; min-height: min(100vh, 1080px); scroll-snap-align: start; padding: 112px 20px 32px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 24px; overflow: hidden">
+    <svg aria-hidden="true" width="38" height="44" viewBox="0 0 26 30" style="position: absolute; left: 58%; top: 128px; z-index: 4"><path d="M2 2 L2 24 L8 18 L12 28 L16 26 L12 17 L21 17 Z" fill="#FFFFFF" stroke="#15131A" stroke-width="2" stroke-linejoin="round"></path></svg>
+
+    <div class="m-stage" style="position: relative; width: 100%; flex: 1; display: flex; align-items: center; justify-content: center; min-height: 38rem">
+      <div style="position: absolute; left: 50%; top: 0; bottom: 0; width: min(38rem, 85%); transform: translateX(-50%); display: flex; align-items: flex-end; justify-content: center; box-sizing: border-box">
+        <img src="img/f819d1c04a28b5e437cc76487779b998.png" alt="Ilustración de Val sonriendo y tomándose una foto con el celular" class="m-img" style="height: 100%; max-height: 54rem; width: auto; object-fit: contain; filter: drop-shadow(0 18px 30px #15131A33)">
+      </div>
+      <div class="m-h1title" style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 12rem">
+        <h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(3.2rem, 17vw, 15rem); line-height: 0.9; letter-spacing: -0.05em; color: {{violeta}}">Portafolio</h1>
+        
+        <div class="m-cta" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px">
+          <a href="#proyectos" onClick="{{nav_proyectos}}" style="padding: 14px 24px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; text-decoration: none; font-size: 16px; font-weight: 700; background: #15131A; color: #FFFFFF">Ver proyectos →</a>
+          <a href="Valerie_Ferrer_CV.pdf" target="_blank" rel="noopener" download="Valerie_Ferrer_CV.pdf" style="padding: 14px 24px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; text-decoration: none; font-size: 16px; font-weight: 700; background: #FFFFFF; color: #15131A; border: 1.5px solid #15131A">Descargar CV</a>
+          <a href="https://wa.me/andvap?s=p" style="padding: 14px 24px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; text-decoration: none; font-size: 16px; font-weight: 700; background: {{lima}}; color: #15131A">Hablemos por WhatsApp</a>
+        </div>
+      </div>
+      <div class="m-hola" style="position: absolute; left: 12%; top: 18%; z-index: 2; padding: 14px 28px; border-radius: 24px 24px 24px 6px; background: {{lima}}; transform: rotate(-8deg); font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 2rem">¡Hola!</div>
+      <div class="m-circ" style="position: absolute; right: 10%; top: 30%; z-index: 2; width: 10rem; height: 10rem; border-radius: 50%; background: {{coral}}; transform: rotate(12deg); display: flex; align-items: center; justify-content: center; text-align: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1.45rem; line-height: 1.05">disponible<br>2027</div>
+      <svg aria-hidden="true" class="m-deco" width="66" height="66" viewBox="0 0 24 24" style="position: absolute; right: 22%; bottom: 14%; z-index: 2; transform: rotate(-10deg)"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.4 3.2 5 6.6 5c2 0 3.4 1.1 4.4 2.6C12 6.1 13.4 5 15.4 5 18.8 5 21 8.4 19.5 11.8 17.5 16.4 12 21 12 21z" fill="{{rosa}}" stroke="#15131A" stroke-width="1.5"></path></svg>
+      <svg aria-hidden="true" class="m-deco" width="60" height="60" viewBox="0 0 24 24" style="position: absolute; left: 20%; bottom: 22%; z-index: 2"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" fill="{{lima}}" stroke="#15131A" stroke-width="1.2"></path></svg>
+    </div>
+
+    <div aria-label="Herramientas" class="m-dock" style="position: relative; z-index: 3; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; padding: 14px 18px; border-radius: 28px; background: #FFFFFF99; border: 1px solid #FFFFFF; box-shadow: 0 10px 30px #15131A1A">
+      <sc-for list="{{dock}}" as="d" hint-placeholder-count="8">
+        <span style="width: 66px; height: 66px; border-radius: 18px; background: {{d.bg}}; color: {{d.on}}; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 19px">{{d.t}}</span>
+      </sc-for>
+    </div>
+  </header>
+
+  <section aria-label="Marcas con las que he trabajado" class="cinta-wrap" style="background: #15131A; color: #FFFFFF; padding: 26px 0; overflow: hidden; display: flex; align-items: center; gap: 28px">
+    <span style="flex-shrink: 0; padding-left: clamp(20px, 5vw, 64px); font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: {{lima}}">trabajé con</span>
+    <div style="overflow: hidden; flex: 1; min-width: 0">
+      <div class="cinta-marcas" style="display: flex; width: max-content">
+        <sc-for list="{{marcasLoop}}" as="mk" hint-placeholder-count="12">
+          <span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px; white-space: nowrap; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(1.4rem, 2.4vw, 2.1rem); letter-spacing: -0.02em">{{mk.t}}<span aria-hidden="true" style="color: {{mk.c}}; font-size: 0.8em">✶</span></span>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="sobre-mi" style="min-height: min(100vh, 1080px); scroll-snap-align: start; box-sizing: border-box; padding: 112px clamp(20px, 6vw, 72px) 64px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; align-content: center">
+    <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
+      <div style="width: 100%; max-width: 32rem; height: min(42rem, 66vh); display: flex; align-items: flex-end; justify-content: center; transform: rotate(-3deg)"><img src="img/56f8725d12e0171447c69509752fa85c.png" alt="Ilustración de Val sonriendo mientras dibuja en una tableta" style="height: 100%; width: auto; object-fit: contain; filter: drop-shadow(0 16px 26px #15131A2E)"></div>
+    </div>
+    <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+      <h2 style="margin: 0; align-self: flex-start; position: relative; display: inline-block; background: {{seleccion}}; padding: 0 10px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.6rem, 7vw, 6rem); letter-spacing: -0.04em; line-height: 1.1">Sobre mí<span aria-hidden="true" style="position: absolute; left: -3px; top: -8px; bottom: 0px; width: 3px; background: rgb(31, 95, 224)"></span><span aria-hidden="true" style="position: absolute; left: -7px; top: -14px; width: 11px; height: 11px; border-radius: 50%; background: rgb(31, 95, 224)"></span><span aria-hidden="true" style="position: absolute; right: -3px; top: 0px; bottom: -8px; width: 3px; background: rgb(31, 95, 224)"></span><span aria-hidden="true" style="position: absolute; right: -7px; bottom: -14px; width: 11px; height: 11px; border-radius: 50%; background: rgb(31, 95, 224)"></span></h2>
+      <div class="m-bio" style="margin: 0; font-size: 1.45rem; line-height: 1.55; max-width: 46rem"><div><span style="font-size: inherit">Diseñadora gráfica con más de 3 años de experiencia en agencias, startups y&nbsp;</span>empresas. Especializada en contenido para redes sociales, identidad visual, ilustración, edición de fotografía y video. Mi enfoque creativo y estratégico garantiza el desarrollo de proyectos visuales atractivos y funcionales.</div></div>
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <strong style="font-size: 21px">formación</strong>
+        <div style="display: flex; align-items: center; gap: 14px">
+          <svg aria-hidden="true" width="66" height="52" viewBox="0 0 72 56"><path d="M4 8a4 4 0 0 1 4-4h18l6 6h32a4 4 0 0 1 4 4v34a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#5AA8F2"></path><path d="M4 18h64v30a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#8CC5FA"></path></svg>
+          <span style="display: flex; flex-direction: column"><strong style="font-size: 21px">Profesional en Diseño Gráfico</strong><span style="font-size: 18px; color: rgb(98, 95, 107); font-style: italic">Universidad Autonoma del Caribe, Barranquilla.</span></span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 14px">
+          <svg aria-hidden="true" width="66" height="52" viewBox="0 0 72 56"><path d="M4 8a4 4 0 0 1 4-4h18l6 6h32a4 4 0 0 1 4 4v34a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#5AA8F2"></path><path d="M4 18h64v30a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#8CC5FA"></path></svg>
+          <span style="display: flex; flex-direction: column"><strong style="font-size: 21px">Diseño UX/UI</strong><span style="font-size: 18px; color: #625F6B; font-style: italic">Coderhouse · en curso</span></span>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px">
+        <strong style="font-size: 21px">Idiomas</strong>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="padding: 10px 22px; border-radius: 20px 20px 20px 5px; background: rgb(31, 95, 224); color: rgb(255, 255, 255); font-size: 18px"><strong>Español</strong> · nativo</span>
+          <span style="padding: 10px 22px; border-radius: 20px 20px 5px; background: rgb(31, 95, 224); color: rgb(255, 255, 255); font-size: 18px"><strong>Inglés</strong> · [A2]</span>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 14px">
+          <strong style="font-size: 21px">Herramientas</strong>
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 16px; max-width: 46rem">
+            <sc-for list="{{skillTools}}" as="st" hint-placeholder-count="7">
+              <span style="display: flex; flex-direction: column; align-items: center; gap: 6px">
+                <span role="img" aria-label="{{st.aria}}" style="position: relative; width: 68px; height: 68px; display: block">
+                  <svg aria-hidden="true" width="68" height="68" viewBox="0 0 60 60" style="position: absolute; inset: 0; transform: rotate(-90deg)"><circle cx="30" cy="30" r="25" fill="none" stroke="#EFEEF2" stroke-width="6"></circle><circle cx="30" cy="30" r="25" fill="none" stroke="{{st.c}}" stroke-width="6" stroke-linecap="round" stroke-dasharray="{{st.dash}}"></circle></svg>
+                  <span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-size: 14px; font-weight: 700">{{st.ab}}</span>
+                </span>
+                <span style="font-size: 15px; text-align: center">{{st.t}}</span>
+              </span>
+            </sc-for>
+          </div>
+        </div>
+    </div>
+    <aside aria-label="Habilidades" style="flex: 1 1 360px; min-width: 0; max-width: 460px; border-radius: 22px; overflow: hidden; background: #FFFFFF; border: 1px solid #15131A1F; box-shadow: 0 18px 44px #15131A1A; transform: rotate(1deg)">
+      <div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: #F1F0F4; border-bottom: 1px solid #15131A14">
+        <span style="width: 12px; height: 12px; border-radius: 50%; background: #FF5F57"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #28C840"></span>
+        
+      </div>
+      <div style="padding: 26px; display: flex; flex-direction: column; gap: 26px">
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <span style="font-family: 'Space Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #625F6B">Áreas de interés</span>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px">
+          <sc-for list="{{skillAreas}}" as="sa" hint-placeholder-count="6">
+            <div style="display: flex; align-items: center; gap: 12px">
+              <span style="width: 40px; height: 40px; flex-shrink: 0; border-radius: 12px; background: {{sa.tint}}; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#15131A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{sa.icon}}"></path></svg></span>
+              <span style="flex: 1; min-width: 0; font-size: 16px; font-weight: 500; line-height: 1.25">{{sa.t}}</span>
+            </div>
+          </sc-for>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'Space Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #625F6B">Otras habilidades</span>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px">
+            <sc-for list="{{skillOther}}" as="so" hint-placeholder-count="10">
+              <span style="padding: 7px 13px; border-radius: 999px; background: {{so.bg}}; color: #15131A; font-size: 14px; font-weight: 500">{{so.t}}</span>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section aria-label="En números" style="padding: 64px clamp(20px, 6vw, 72px); background: #F6F5F8">
+    <div class="m-stats" style="max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px">
+      <sc-for list="{{stats}}" as="st2" hint-placeholder-count="4">
+        <div style="background: #FFFFFF; border-radius: 22px; padding: 26px 28px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 10px 30px #15131A0F; transform: rotate({{st2.r}})">
+          <span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(3rem, 5vw, 4.5rem); letter-spacing: -0.05em; line-height: 1; color: {{st2.c}}">{{st2.n}}</span>
+          <span style="font-size: 16px; line-height: 1.4; color: #3A3842">{{st2.t}}</span>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="indice" aria-label="Servicios" style="scroll-margin-top: 0px; position: relative; min-height: min(100vh, 1080px); scroll-snap-align: start; background: #F6F5F8; overflow: hidden">
+    <div class="esc-titulo" style="position: absolute; left: clamp(20px, 4vw, 56px); top: 96px; z-index: 5; display: flex; flex-direction: column; gap: 6px">
+      <span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #625F6B">~/escritorio-de-val/servicios</span>
+      <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.3rem, 5vw, 4.5rem); letter-spacing: -0.05em; line-height: 1">Servicios</h2>
+      <span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 1.35rem; color: #3A3842">abre una carpeta ↓</span>
+    </div>
+    <div class="esc-deco" style="position: absolute; left: 50%; top: 12%; bottom: 0; width: min(18rem, 50%); transform: translateX(-50%); display: flex; align-items: flex-end; justify-content: center"><img src="img/13b4df2e2efe89507275049c50624503.png" alt="Ilustración de Val sorprendida con las manos en la boca" style="height: 100%; width: auto; object-fit: contain; filter: drop-shadow(0 16px 26px #15131A2E)"></div>
+    <div class="esc-carpetas" style="position: absolute; inset: 0; z-index: 4; pointer-events: none">
+      <sc-for list="{{indice}}" as="i" hint-placeholder-count="8">
+        <div class="esc-item" style="position: absolute; left: {{i.x}}; top: {{i.y}}; transform: rotate({{i.r}}); pointer-events: auto">
+          <button type="button" class="carpeta" onClick="{{i.pick}}" aria-expanded="{{i.open}}" aria-controls="carpeta-abierta" style="all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 14px; box-sizing: border-box">
+            <span style="position: relative; display: block; width: 100%; max-width: 230px; height: 210px">
+              <span style="position: absolute; left: 0; right: 0; top: 52px; height: 40px; border-radius: 16px 16px 0 0; background: {{i.back}}"></span>
+              <span class="peek" style="position: absolute; left: 0; right: 0; top: 0; height: 120px; display: block">
+                <sc-for list="{{i.peek}}" as="k" hint-placeholder-count="3">
+                  <sc-if value="{{k.isImg}}" hint-placeholder-val="{{ true }}">
+                    <img src="{{k.img}}" alt="" style="position: absolute; left: {{k.x}}; top: {{k.y}}; width: {{k.w}}; height: {{k.h}}; object-fit: cover; object-position: top; border-radius: 8px; border: 3px solid #FFFFFF; box-shadow: 0 6px 14px #15131A26; transform: rotate({{k.r}})">
+                  </sc-if>
+                  <sc-if value="{{k.isTile}}" hint-placeholder-val="{{ false }}">
+                    <span style="position: absolute; left: {{k.x}}; top: {{k.y}}; width: {{k.w}}; height: {{k.h}}; border-radius: 12px; background: {{k.bg}}; color: {{k.fg}}; display: flex; align-items: center; justify-content: center; font-family: 'Space Mono', monospace; font-weight: 700; font-size: 18px; box-shadow: 0 6px 14px #15131A26; transform: rotate({{k.r}})">{{k.t}}</span>
+                  </sc-if>
+                </sc-for>
+              </span>
+              <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 128px; border-radius: 18px; background: {{i.front}}; box-shadow: {{i.ring}}"></span>
+            </span>
+            <span style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 1.6rem; line-height: 1.1; text-align: center">{{i.t}}</span>
+          </button>
+        </div>
+      </sc-for>
+    </div>
+    <div class="esc-deco" style="position: absolute; left: 54%; top: 52%; width: 170px; padding: 6px; border-radius: 10px; background: #FFFFFF; box-shadow: 0 12px 30px #15131A26; border: 1px solid #15131A14; font-size: 14px; display: flex; flex-direction: column"><span style="padding: 6px 10px; border-radius: 6px">Cortar</span>
+      <span style="padding: 6px 10px; border-radius: 6px">Copiar</span>
+      <span style="padding: 6px 10px; border-radius: 6px">Pegar</span>
+      <span style="padding: 6px 10px; border-radius: 6px; background: rgb(31, 95, 224); color: rgb(255, 255, 255); font-weight: 700">Diseñar ✦</span>
+    </div>
+    <svg class="esc-deco" aria-hidden="true" width="24" height="28" viewBox="0 0 26 30" style="position: absolute; left: calc(54% + 150px); top: calc(52% + 120px)"><path d="M2 2 L2 24 L8 18 L12 28 L16 26 L12 17 L21 17 Z" fill="#FFFFFF" stroke="#15131A" stroke-width="2" stroke-linejoin="round"></path></svg>
+    <svg class="esc-deco" aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" style="position: absolute; left: 36%; top: 14%; transform: rotate(14deg)"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.4 3.2 5 6.6 5c2 0 3.4 1.1 4.4 2.6C12 6.1 13.4 5 15.4 5 18.8 5 21 8.4 19.5 11.8 17.5 16.4 12 21 12 21z" fill="{{coral}}" stroke="#15131A" stroke-width="1.5"></path></svg>
+    <svg class="esc-deco" aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="position: absolute; left: 62%; top: 10%"><path d="M12 1 L14 10 L23 12 L14 14 L12 23 L10 14 L1 12 L10 10 Z" fill="{{rosa}}" stroke="#15131A" stroke-width="1.2"></path></svg>
+    <span class="esc-deco" style="position: absolute; left: 30%; bottom: 14%; padding: 8px 14px; border-radius: 999px; background: {{lima}}; transform: rotate(-6deg); font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">+ SEO</span>
+    <sc-if value="{{hasOpen}}" hint-placeholder-val="{{ false }}">
+      <div class="esc-velo" aria-hidden="true" onClick="{{close}}" style="position: absolute; inset: 0; z-index: 20; background: #15131A33"></div>
+      <div id="carpeta-abierta" class="panel-carpeta" style="position: absolute; left: 0; right: 0; top: 8%; margin: 0 auto; width: min(860px, 92%); max-height: 84%; overflow-y: auto; z-index: 30; border-radius: 28px; background: {{open.front}}; padding: clamp(20px, 3vw, 32px); box-sizing: border-box; display: flex; flex-direction: column; gap: 22px; box-shadow: 0 30px 80px #15131A40">
+          <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-start">
+            <div style="display: flex; flex-direction: column; gap: 6px; max-width: 36rem">
+              <span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #3A3842">carpeta abierta · ({{open.n}})</span>
+              <strong style="font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; font-size: clamp(2.25rem, 5vw, 3.25rem); line-height: 1">{{open.t}}</strong>
+              <span style="font-size: 1rem; line-height: 1.5">{{open.d}}</span>
+            </div>
+            <button type="button" onClick="{{close}}" aria-label="Cerrar carpeta" style="all: unset; cursor: pointer; width: 44px; height: 44px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1">×</button>
+          </div>
+          <sc-if value="{{open.hasItems}}" hint-placeholder-val="{{ true }}">
+            <sc-if value="{{open.hasCollage}}" hint-placeholder-val="{{ false }}">
+              <img src="{{open.collage}}" alt="{{open.collageAlt}}" style="width: 100%; height: auto; display: block; border-radius: 20px; background: #FFFFFF; box-shadow: 0 12px 30px #15131A1F">
+            </sc-if>
+            <sc-if value="{{open.noCollage}}" hint-placeholder-val="{{ true }}">
+              <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 14px">
+                <sc-for list="{{open.items}}" as="p" hint-placeholder-count="3">
+                  <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
+                    <img src="{{p.img}}" alt="{{p.name}}" style="width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: contain; background: #FFFFFF; padding: 6px; border-radius: 14px; border: 4px solid #FFFFFF; box-sizing: border-box; box-shadow: 0 8px 20px #15131A1F">
+                    <figcaption style="font-size: 14px; font-weight: 600">{{p.name}}</figcaption>
+                  </figure>
+                </sc-for>
+              </div>
+            </sc-if>
+            <a href="proyectos.html" style="align-self: flex-start; padding: 12px 22px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: #15131A; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 700">ver todos los proyectos →</a>
+          </sc-if>
+          <sc-if value="{{open.empty}}" hint-placeholder-val="{{ false }}">
+            <span style="padding: 18px 20px; border-radius: 16px; border: 2px dashed #15131A40; font-size: 15px">Esta carpeta se está llenando: muy pronto encontrarás aquí mis proyectos de {{open.t}}.</span>
+          </sc-if>
+        </div>
+    </sc-if>
+  </section>
+
+
+  <section id="destacado" style="min-height: min(100vh, 1080px); scroll-snap-align: start; box-sizing: border-box; padding: 112px clamp(20px, 6vw, 72px) 64px; display: flex; flex-direction: column; justify-content: center; gap: 32px; background: #FFF8D6">
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: flex-end">
+      <div style="display: flex; flex-direction: column; gap: 12px; max-width: 46rem">
+        <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #625F6B">proyecto destacado · paso a paso</span>
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: -0.05em; line-height: 1">La Jugada <span style="background: {{coral}}; padding: 0 10px; border-radius: 10px">Mundialista</span></h2>
+        <span style="font-size: 1.1rem; line-height: 1.55">Campaña visual para SuperGiros Atlántico durante el Mundial 2026: del concepto a las piezas en redes, el material P.O.P. y las activaciones en puntos de venta.</span>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px">
+        <span style="padding: 7px 14px; border-radius: 999px; background: #FFFFFF; border: 1.5px solid #15131A; font-family: 'Space Mono', monospace; font-size: 12px">2026</span>
+        <span style="padding: 7px 14px; border-radius: 999px; background: #FFFFFF; border: 1.5px solid #15131A; font-family: 'Space Mono', monospace; font-size: 12px">campaña 360</span>
+        <span style="padding: 7px 14px; border-radius: 999px; background: #15131A; color: #FFFFFF; font-family: 'Space Mono', monospace; font-size: 12px">● activada en PDV</span>
+      </div>
+    </div>
+    <div tabindex="0" aria-label="Etapas del proyecto" style="display: flex; gap: 22px; overflow-x: auto; padding: 14px 6px 26px; scroll-snap-type: x mandatory">
+      <sc-for list="{{etapas}}" as="et" hint-placeholder-count="6">
+        <article class="etapa" style="flex: 0 0 min(300px, 78vw); scroll-snap-align: start; background: #FFFFFF; border-radius: 18px; overflow: hidden; box-shadow: 0 14px 34px #15131A1A; transform: rotate({{et.r}}); display: flex; flex-direction: column">
+          <span style="display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 14px; background: #F1F0F4"><span style="font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">({{et.n}}) {{et.t}}</span><span style="padding: 3px 10px; border-radius: 999px; background: {{et.c}}; color: {{et.on}}; font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700">{{et.estado}}</span></span>
+          <sc-if value="{{et.hasImg}}" hint-placeholder-val="{{ true }}">
+            <img src="{{et.img}}" alt="{{et.t}}" style="width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: contain; background: #F1F0F4; padding: 10px; box-sizing: border-box; display: block">
+          </sc-if>
+          <sc-if value="{{et.noImg}}" hint-placeholder-val="{{ false }}">
+            <span style="height: 16rem; padding: 22px; box-sizing: border-box; display: flex; align-items: center; background: {{seleccion}}; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 1.35rem; line-height: 1.25; letter-spacing: -0.02em">{{et.quote}}</span>
+          </sc-if>
+          <span style="padding: 14px 16px 18px; font-size: 14px; line-height: 1.5; color: #3A3842">{{et.d}}</span>
+        </article>
+      </sc-for>
+    </div>
+    <a href="#proyectos" onClick="{{verCasoJugada}}" style="align-self: flex-start; padding: 14px 24px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: #15131A; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 700">ver ficha completa del caso →</a>
+  </section>
+
+
+  <section id="proyectos" style="min-height: min(100vh, 1080px); scroll-snap-align: start; box-sizing: border-box; padding: 112px clamp(20px, 6vw, 72px) 64px; display: flex; flex-direction: column; justify-content: center; gap: 36px">
+    <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: -0.05em; line-height: 1">Proyectos <span style="background: rgb(255, 143, 209); padding: 0px 10px; border-radius: 10px">Favoritos</span></h2>
+    <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #625F6B; margin-top: -16px">desliza o usa las flechas para ver más</span>
+    <sc-if value="{{noCase}}" hint-placeholder-val="{{ true }}">
+    <div style="position: relative; padding: 0 clamp(8px, 3vw, 40px)">
+      <button type="button" class="flecha" onClick="{{scrollPrev}}" aria-label="Ver proyectos anteriores" style="all: unset; cursor: pointer; position: absolute; left: -8px; top: 50%; z-index: 5; width: 56px; height: 56px; margin-top: -28px; border-radius: 50%; background: #FFFFFF; border: 1.5px solid #15131A; box-shadow: 0 10px 24px #15131A26; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#15131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></button>
+      <button type="button" class="flecha" onClick="{{scrollNext}}" aria-label="Ver más proyectos" style="all: unset; cursor: pointer; position: absolute; right: -8px; top: 50%; z-index: 5; width: 56px; height: 56px; margin-top: -28px; border-radius: 50%; background: #FFFFFF; border: 1.5px solid #15131A; box-shadow: 0 10px 24px #15131A26; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#15131A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></button>
+    <div id="fila-proyectos" style="display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 12px 6px 28px; margin: 0 -6px">
+      <sc-for list="{{projects}}" as="p" hint-placeholder-count="6">
+        <button type="button" class="tarjeta" onClick="{{p.pick}}" aria-controls="proyectos" style="all: unset; cursor: pointer; box-sizing: border-box; flex: 0 0 min(360px, 78vw); scroll-snap-align: start; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; border: 1px solid #15131A1F; text-decoration: none; color: #15131A; background: #FFFFFF; transform: rotate({{p.r}}); box-shadow: 0 10px 30px #15131A12">
+          <span style="display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: #F1F0F4"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF5F57"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: #28C840"></span><span style="flex: 1; text-align: center; font-family: 'Space Mono', monospace; font-size: 11px">{{p.file}}</span></span>
+          <span style="position: relative; aspect-ratio: 4 / 5; max-height: 52vh; background: #F1F0F4; display: block; overflow: hidden; padding: 12px; box-sizing: border-box"><img src="{{p.img}}" alt="{{p.alt}}" style="width: 100%; height: 100%; object-fit: contain; display: block"><span style="position: absolute; left: 12px; top: 12px; padding: 5px 10px; border-radius: 999px; background: {{p.bg}}; color: {{p.on}}; font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700">{{p.area}}</span></span>
+          <span style="padding: 16px; display: flex; flex-direction: column; gap: 6px"><strong style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.35rem; letter-spacing: -0.02em">{{p.name}}</strong><span style="font-size: 14px; color: #3A3842">{{p.line}}</span><span style="display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 6px; font-family: 'Space Mono', monospace; font-size: 12px; color: #625F6B"><span>{{p.meta}}</span><span style="color: #15131A; font-weight: 700">ver más →</span></span></span>
+        </button>
+      </sc-for>
+    </div>
+    </div>
+    </sc-if>
+    <sc-if value="{{hasCase}}" hint-placeholder-val="{{ false }}">
+      <div class="panel-caso" role="region" aria-label="{{caso.name}}" style="width: 100%; border-radius: 22px; overflow: hidden; background: #FFFFFF; border: 1px solid #15131A1F; box-shadow: 0 24px 60px #15131A1F">
+        <div style="display: flex; align-items: center; gap: 8px; padding: 12px 18px; background: #F1F0F4; border-bottom: 1px solid #15131A14">
+          <button type="button" onClick="{{closeCase}}" aria-label="Cerrar" style="all: unset; cursor: pointer; width: 14px; height: 14px; border-radius: 50%; background: #FF5F57"></button>
+          <span style="width: 14px; height: 14px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 14px; height: 14px; border-radius: 50%; background: #28C840"></span>
+          <span style="flex: 1; text-align: center; font-family: 'Space Mono', monospace; font-size: 12px">{{caso.file}}</span>
+          <button type="button" onClick="{{prevCase}}" aria-label="Campaña anterior" style="all: unset; cursor: pointer; width: 36px; height: 36px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 16px">←</button>
+          <button type="button" onClick="{{nextCase}}" aria-label="Siguiente campaña" style="all: unset; cursor: pointer; width: 36px; height: 36px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 16px">→</button>
+          <button type="button" onClick="{{closeCase}}" style="all: unset; cursor: pointer; padding: 8px 16px; border-radius: 999px; background: #15131A; color: #FFFFFF; font-size: 13px; font-weight: 600">volver a proyectos ×</button>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: stretch">
+          <img src="{{caso.img}}" alt="{{caso.alt}}" style="flex: 1 1 300px; min-width: 0; max-width: 420px; width: 100%; height: 30rem; object-fit: contain; background: #F1F0F4; padding: 14px; box-sizing: border-box; display: block">
+          <div style="flex: 999 1 460px; min-width: 0; padding: clamp(20px, 3vw, 36px); box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+            <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; justify-content: space-between">
+              <div style="display: flex; flex-direction: column; gap: 12px; max-width: 34rem">
+                <span style="align-self: flex-start; padding: 5px 12px; border-radius: 999px; background: {{caso.bg}}; color: {{caso.on}}; font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700">{{caso.area}}</span>
+                <strong style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.25rem, 4vw, 3.5rem); letter-spacing: -0.04em; line-height: 1">{{caso.name}}</strong>
+                <span style="font-size: 1.05rem; line-height: 1.55">{{caso.line}}</span>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 12px 20px; padding: 16px 18px; border-radius: 16px; background: #F6F5F8">
+                <span style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; color: #625F6B">CLIENTE</span><span style="font-weight: 600">{{caso.cliente}}</span></span>
+                <span style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; color: #625F6B">AÑO</span><span style="font-weight: 600">{{caso.anioTxt}}</span></span>
+                <span style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; color: #625F6B">MI ROL</span><span style="font-weight: 600; line-height: 1.35">{{caso.rolTxt}}</span></span>
+                <span style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; color: #625F6B">FORMATOS</span><span style="font-weight: 600">{{caso.formatos}}</span></span>
+              </div>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+              <span style="padding: 14px 16px; border-radius: 14px; border: 1.5px solid #15131A1F; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; color: #625F6B">EL RETO</span><span style="font-size: 14px; line-height: 1.45">[Qué necesitaba la marca con esta campaña.]</span></span>
+              <span style="padding: 14px 16px; border-radius: 14px; border: 1.5px solid #15131A1F; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; color: #625F6B">RESULTADO</span><span style="font-size: 14px; line-height: 1.45">[Un dato real o un logro: alcance, registros, piezas producidas.]</span></span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px; min-width: 0">
+              <span style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><strong style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 1.35rem; letter-spacing: -0.03em">piezas de la campaña</strong><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #625F6B">desliza →</span></span>
+              <div tabindex="0" aria-label="Piezas de la campaña" style="display: flex; gap: 14px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory">
+                <sc-for list="{{caso.slots}}" as="sl" hint-placeholder-count="6">
+                  <figure style="margin: 0; flex: 0 0 190px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px">
+                    <sc-if value="{{sl.hasImg}}" hint-placeholder-val="{{ false }}">
+                      <img src="{{sl.img}}" alt="{{sl.t}}" style="width: 100%; height: 11rem; object-fit: contain; background: #F1F0F4; padding: 6px; box-sizing: border-box; border-radius: 12px; display: block; box-shadow: 0 6px 16px #15131A1F">
+                    </sc-if>
+                    <sc-if value="{{sl.noImg}}" hint-placeholder-val="{{ true }}">
+                      <span style="height: 11rem; border-radius: 12px; border: 2px dashed #15131A40; background: #F6F5F8; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 10px; box-sizing: border-box">
+                        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#625F6B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"></rect><circle cx="9" cy="10" r="2"></circle><path d="M21 16l-5-5-9 9"></path></svg>
+                        <span style="font-family: 'Space Mono', monospace; font-size: 10px; font-weight: 700; color: #3A3842">[REEMPLAZAR]</span>
+                      </span>
+                    </sc-if>
+                    <figcaption style="font-size: 13px; font-weight: 600">{{sl.t}}</figcaption>
+                  </figure>
+                </sc-for>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+  </section>
+  <section id="proceso" style="min-height: min(100vh, 1080px); scroll-snap-align: start; box-sizing: border-box; padding: 104px clamp(20px, 6vw, 72px) 56px; display: flex; flex-direction: column; justify-content: center; gap: 32px">
+    <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.8rem, 7vw, 6.5rem); letter-spacing: -0.05em; line-height: 1; text-align: center">Cargando tu proyecto…</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin: 8px 0 10px">
+    <div style="flex: 1 1 340px; min-width: 0; border-radius: 16px; overflow: hidden; border: 1px solid #15131A1F; box-shadow: 0 16px 40px #15131A14; transform: rotate(-1.5deg)">
+      <div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: #F1F0F4; border-bottom: 1px solid #15131A14">
+        <span style="width: 12px; height: 12px; border-radius: 50%; background: #FF5F57"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #28C840"></span>
+        <span style="flex: 1; text-align: center; font-family: 'Space Mono', monospace; font-size: 12px">lo-creativo.ai</span>
+      </div>
+      <div style="padding: clamp(22px, 3vw, 40px) clamp(24px, 3vw, 44px); background: {{violeta}}; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px"><strong style="font-family: &quot;Bricolage Grotesque&quot;, sans-serif; font-weight: 600; font-size: clamp(2.2rem, 3.2vw, 3.25rem); letter-spacing: -0.03em">Lo creativo</strong>
+        <span style="font-size: clamp(1rem, 1.3vw, 1.3rem); line-height: 1.5">Identidad visual, empaques, papelería creativa, material P.O.P. y key visuals para campañas.</span>
+      </div>
+    </div>
+    <div style="flex: 1 1 340px; min-width: 0; border-radius: 16px; overflow: hidden; border: 1px solid #15131A1F; box-shadow: 0 16px 40px #15131A14; transform: rotate(1.5deg)">
+      <div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: #F1F0F4; border-bottom: 1px solid #15131A14">
+        <span style="width: 12px; height: 12px; border-radius: 50%; background: #FF5F57"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #FEBC2E"></span><span style="width: 12px; height: 12px; border-radius: 50%; background: #28C840"></span>
+        <span style="flex: 1; text-align: center; font-family: 'Space Mono', monospace; font-size: 12px">lo-digital.wp</span>
+      </div>
+      <div style="padding: clamp(22px, 3vw, 40px) clamp(24px, 3vw, 44px); background: #15131A; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px"><strong style="font-family: &quot;Bricolage Grotesque&quot;, sans-serif; font-weight: 600; font-size: clamp(2.2rem, 3.2vw, 3.25rem); letter-spacing: -0.03em">Lo digital</strong>
+        <span style="font-size: clamp(1rem, 1.3vw, 1.3rem); line-height: 1.5">Contenido para RRSS, gestión de WordPress, SEO on-page y estrategia en LinkedIn.</span>
+      </div>
+    </div>
+    </div>
+    <div style="height: 26px; border-radius: 999px; background: #EFEEF2; overflow: hidden; display: flex"><span style="width: 25%; background: {{rosa}}"></span><span style="width: 25%; background: {{coral}}"></span><span style="width: 25%; background: {{violeta}}"></span><span style="width: 25%; background: {{lima}}"></span></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 20px">
+      <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+        <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #625F6B">{{s.n}}</span><strong style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(1.5rem, 2vw, 2rem)">{{s.t}}</strong><span style="font-size: clamp(15px, 1.1vw, 18px); line-height: 1.5">{{s.d}}</span><span style="align-self: flex-start; margin-top: 4px; padding: 4px 10px; border-radius: 6px; background: #F1F0F4; font-family: 'Space Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.04em">{{s.tag}}</span></div>
+      </sc-for>
+    </div>
+  </section>
+
+  <footer id="contacto" style="min-height: min(100vh, 1080px); scroll-snap-align: start; box-sizing: border-box; padding: 112px clamp(20px, 6vw, 72px) 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; text-align: center">
+    <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(2.8rem, 13vw, 12rem); letter-spacing: -0.05em; line-height: 1">Trabajemos<br><span style="position: relative; display: inline-block; background: rgb(207, 225, 255); padding: 0px 20px">juntos<span aria-hidden="true" style="position: absolute; left: -3px; top: -18px; bottom: 0px; width: 7px; background: rgb(31, 95, 224)"></span><span aria-hidden="true" style="position: absolute; left: -12px; top: -32px; width: 24px; height: 24px; border-radius: 50%; background: rgb(31, 95, 224)"></span><span aria-hidden="true" style="position: absolute; right: -3px; top: 0px; bottom: -18px; width: 7px; background: rgb(31, 95, 224)"></span><span aria-hidden="true" style="position: absolute; right: -12px; bottom: -32px; width: 24px; height: 24px; border-radius: 50%; background: rgb(31, 95, 224)"></span></span> <span style="background: rgb(212, 245, 60); padding: 0px 12px; border-radius: 12px">✦</span></h2>
+    <p style="margin: 0; font-size: clamp(1.2rem, 2vw, 1.6rem); line-height: 1.5; max-width: 44rem">¿Tienes una marca, un lanzamiento o una web que necesita amor? Escríbeme, me encanta empezar proyectos nuevos.</p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 10px; border-radius: 999px; background: #F1F0F4">
+      <a href="mailto:valerie.ferrerp@gmail.com" style="padding: 18px 34px; min-height: 60px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; background: #15131A; color: #FFFFFF; text-decoration: none; font-size: 19px; font-weight: 700">Escríbeme</a>
+      <a href="https://wa.me/andvap?s=p" style="padding: 18px 34px; min-height: 60px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; color: #15131A; text-decoration: none; font-size: 19px">Whatsapp</a>
+      <a href="https://www.linkedin.com/in/valerie-ferrer/" style="padding: 18px 34px; min-height: 60px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; color: #15131A; text-decoration: none; font-size: 19px">Linkedin</a>
+      <a href="https://www.behance.net/valferrer_" style="padding: 18px 34px; min-height: 60px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px; color: #15131A; text-decoration: none; font-size: 19px">Behance ›</a>
+    </div>
+    <div class="m-info" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 44px; font-size: 18px; color: #625F6B"><span>Valerie.ferrerp@gmail.com</span><span>+57 (301) 568 0994</span><span>Barranquila</span>
+    </div>
+    <div style="width: 100%; max-width: 1440px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid #15131A1F; padding-top: 20px; margin-top: 24px; font-family: 'Space Mono', monospace; font-size: 12px; color: #625F6B">
+      <span>© 2026 Val Ferrer · Diseño gráfico + digital · Barranquilla</span>
+      <a href="#inicio" style="color: #15131A; text-decoration: none; font-weight: 700; padding: 10px 0">volver arriba ↑</a>
+    </div>
+  </footer>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"azul":{"editor":"color","default":"#1F5FE0","section":"Colores"},"seleccion":{"editor":"color","default":"#CFE1FF","section":"Colores"},"violeta":{"editor":"color","default":"#5B2EFF","section":"Acentos"},"coral":{"editor":"color","default":"#FF5B3A","section":"Acentos"},"rosa":{"editor":"color","default":"#FF8FD1","section":"Acentos"},"lima":{"editor":"color","default":"#D4F53C","section":"Acentos"},"$preview":{"width":1440,"height":5600}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    const map = { inicio: null, 'sobre-mi': 'sobre-mi', indice: 'indice', destacado: 'proyectos', proyectos: 'proyectos', proceso: 'proceso', contacto: 'contacto' };
+    if (typeof IntersectionObserver === 'undefined') return;
+    this._spy = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const v = map[e.target.id];
+        if (v !== undefined && ((this.state && this.state.nav) || null) !== v) this.setState({ nav: v });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    this._spyTimer = setTimeout(() => {
+      Object.keys(map).forEach((id) => { const el = document.getElementById(id); if (el) this._spy.observe(el); });
+    }, 300);
+  }
+  componentWillUnmount() {
+    if (this._spyTimer) clearTimeout(this._spyTimer);
+    if (this._spy) this._spy.disconnect();
+  }
+  renderVals() {
+    const violeta = this.props.violeta ?? '#5B2EFF';
+    const coral = this.props.coral ?? '#FF5B3A';
+    const rosa = this.props.rosa ?? '#FF8FD1';
+    const lima = this.props.lima ?? '#D4F53C';
+    const azul = this.props.azul ?? '#1F5FE0';
+    const seleccion = this.props.seleccion ?? '#CFE1FF';
+    const T = '#15131A';
+    const IMG = (img, x, y, w, h, r) => ({ isImg: true, isTile: false, img: 'img/' + img, x, y, w, h, r });
+    const TILE = (t, bg, fg, x, y, w, h, r) => ({ isImg: false, isTile: true, t, bg, fg, x, y, w, h, r });
+    const ITEM = (img, name) => ({ img: 'img/' + img, name });
+    const base = [
+      { id: 'branding', x: '6%', y: '36%', r: '-5deg', n: '01', t: 'branding', front: '#FFD3DD', back: '#F59BB0', d: 'Identidades visuales, logos y manuales de marca.',
+        peek: [TILE('Ai', '#2B1100', '#FF9A00', '14%', '18px', '62px', '62px', '-8deg'), TILE('Aa', '#FFFFFF', '#15131A', '44%', '6px', '70px', '80px', '4deg'), TILE('', violeta, '#FFF', '68%', '22px', '52px', '52px', '10deg')], items: [] },
+      { id: 'empaques', x: '20%', y: '20%', r: '4deg', n: '02', t: 'empaques', front: '#9CC2B2', back: '#4E7D6C', d: 'Empaques, etiquetas y artes finales para producción.',
+        peek: [TILE('◧', '#F8CB90', '#15131A', '16%', '14px', '74px', '70px', '-6deg'), TILE('◫', '#FFFFFF', '#15131A', '50%', '4px', '78px', '84px', '6deg')], items: [] },
+      { id: 'papeleria', x: '8%', y: '64%', r: '3deg', n: '03', t: 'papelería', front: '#F8CB90', back: '#EE8A2E', d: 'Tarjetas, invitaciones y piezas impresas con acabados.',
+        peek: [TILE('✉', '#FFFFFF', '#15131A', '14%', '16px', '84px', '60px', '-7deg'), TILE('✦', rosa, '#15131A', '56%', '6px', '62px', '78px', '8deg')], items: [] },
+      { id: 'pop', x: '22%', y: '52%', r: '-4deg', n: '04', t: 'material p.o.p.', front: '#F5D98B', back: '#E2B033', d: 'Afiches, volantes, pasacalles y material para punto de venta.',
+        peek: [IMG('06a7cda709822114aa5aedaf14e92dd9.jpg', '8%', '14px', '70px', '92px', '-8deg'), IMG('7ebc2801336697f34784bf3d7f6bfcdd.jpg', '38%', '0px', '66px', '100px', '3deg'), IMG('ee70e10afa0de6185024bb0d08fcb321.jpg', '62%', '24px', '86px', '60px', '9deg')],
+        items: [ITEM('06a7cda709822114aa5aedaf14e92dd9.jpg', 'La Jugada Ganadora · volante'), ITEM('ee70e10afa0de6185024bb0d08fcb321.jpg', 'Recarga Transmetro · afiche'), ITEM('7ebc2801336697f34784bf3d7f6bfcdd.jpg', 'Muévete fácil · volante'), ITEM('de1672cb332e20e7b801153c1115db4f.jpg', 'Western Union · pasacalle')] },
+      { id: 'redes', x: '70%', y: '14%', r: '5deg', n: '05', t: 'redes y campañas', front: '#F2B8F0', back: '#D47AD6', d: 'Key visuals, posts, stories, pauta digital y campañas CRM.', collage: 'img/e6a51bf3027bd65b2b02cc5b32e850c7.jpg', collageAlt: 'Collage de piezas para redes sociales y campañas de SuperGiros junto a un celular con la app',
+        peek: [IMG('78f2551448e6caaf5e392b26d5212da6.jpg', '6%', '16px', '80px', '80px', '-7deg'), IMG('677d0fc255552a27ac100bb84ed2ea14.jpg', '38%', '0px', '72px', '96px', '2deg'), IMG('3d41177008cb5db237dc366d2adea1b0.jpg', '66%', '14px', '58px', '96px', '9deg')],
+        items: [ITEM('78f2551448e6caaf5e392b26d5212da6.jpg', 'Estrena APP & iPhone'), ITEM('677d0fc255552a27ac100bb84ed2ea14.jpg', 'Gafas Mundialistas'), ITEM('3d41177008cb5db237dc366d2adea1b0.jpg', 'Beneficios SuperGiros'), ITEM('620c1bf6a8a9e3c9c25f845bf0eafb42.jpg', 'Pauta 2026 · Baloto'), ITEM('dd1d27b69dad5b232bafeb69681cc5cb.jpg', 'Regreso a clases')] },
+      { id: 'web', x: '84%', y: '30%', r: '-3deg', n: '06', t: 'web + seo', front: '#B8E3F6', back: '#62B9E2', d: 'Landings, sitios en WordPress y SEO on-page.',
+        peek: [IMG('7edb378116e888610a0cb75581ed47c2.jpg', '22%', '0px', '84px', '104px', '-4deg'), TILE('in', '#0A66C2', '#FFFFFF', '60%', '22px', '58px', '58px', '8deg')],
+        items: [ITEM('7edb378116e888610a0cb75581ed47c2.jpg', 'Únete a la familia · landing')] },
+      { id: 'informes', x: '68%', y: '50%', r: '-5deg', n: '07', t: 'informes corporativos', front: '#D3CBF7', back: '#8F7FE0', d: 'Informes de gestión, presentaciones ejecutivas y planes estratégicos.',
+        peek: [TILE('▤', '#FFFFFF', '#15131A', '16%', '10px', '80px', '86px', '-5deg'), TILE('▮▮', '#15131A', lima, '56%', '22px', '66px', '60px', '7deg')], items: [] },
+      { id: 'interna', x: '82%', y: '66%', r: '4deg', n: '08', t: 'comunicación interna', front: '#BDEACD', back: '#5DBB87', d: 'Incentivos, instructivos y avisos para colaboradores y equipo comercial.',
+        peek: [IMG('9b5bef5e4f156d342ebedcd6bdb07005.jpg', '4%', '26px', '96px', '56px', '-6deg'), IMG('bbc28ec06e164adcc79b39eab84e4420.jpg', '42%', '0px', '68px', '90px', '3deg'), IMG('3399cc313b3d1bad1003fa8a1b09244b.jpg', '68%', '18px', '60px', '76px', '10deg')],
+        items: [ITEM('9b5bef5e4f156d342ebedcd6bdb07005.jpg', 'Media Venta Comercial'), ITEM('bbc28ec06e164adcc79b39eab84e4420.jpg', 'Amigo Colocador'), ITEM('3399cc313b3d1bad1003fa8a1b09244b.jpg', 'Ajustes por festivo')] }
+    ];
+    const abierta = (this.state && this.state.abierta) || null;
+    const indice = base.map((f) => ({ ...f, open: abierta === f.id ? 'true' : 'false', ring: abierta === f.id ? '0 0 0 4px #15131A' : 'none', pick: () => this.setState({ abierta: abierta === f.id ? null : f.id }) }));
+    const sel = base.find((f) => f.id === abierta);
+    const open = sel ? { ...sel, hasItems: sel.items.length > 0, empty: sel.items.length === 0, hasCollage: !!sel.collage, noCollage: !sel.collage } : null;
+    const marcas = [['SuperGiros', lima], ['NextCity Labs', rosa], ['Look & Color by Evy', coral], ['Blue Motion', seleccion], ['Aloha Tienda', lima], ['Sol de Verano', rosa], ['Nu Crown', coral], ['Anymes Store', seleccion], ['Tienda Nasu', lima], ['Venux Store', rosa], ['IWAPA', coral]].map(([t, c]) => ({ t, c }));
+    const projectsBase = [
+        { r: '-1deg', file: 'estrena_app_iphone.png', bg: rosa, on: T, area: 'RRSS · CAMPAÑA', img: 'img/78f2551448e6caaf5e392b26d5212da6.jpg', pos: 'center', alt: 'Post de la campaña Estrena APP y iPhone con SuperGiros', cliente: 'SuperGiros', formatos: 'post · story · b2chat', slots: [{ t: 'Post feed' }, { t: 'Story / historia' }, { t: 'B2Chat 1' }, { t: 'B2Chat 2' }, { t: 'Toque sport' }, { t: 'Mockup de la app' }], name: 'Estrena APP & iPhone', line: 'Campaña digital para impulsar descargas y registros en la nueva app.' },
+        { r: '1.5deg', file: 'gafas_mundialistas.png', bg: violeta, on: '#FFFFFF', area: 'KEY VISUAL', img: 'img/677d0fc255552a27ac100bb84ed2ea14.jpg', pos: 'top', alt: 'Key visual de la promoción Gafas Mundialistas SuperGiros y BetPlay', cliente: 'SuperGiros × BetPlay', formatos: 'KV · adaptaciones', slots: [{ t: 'Key visual' }, { t: 'Adaptación story' }, { t: 'Adaptación post' }, { t: 'Doblete home' }, { t: 'Presentación (pptx)' }, { t: 'Foto del producto' }], name: 'Gafas Mundialistas', line: 'Key visual de promoción mundialista para SuperGiros y BetPlay.' },
+        { r: '-0.5deg', file: 'jugada_mundialista.png', bg: coral, on: T, area: 'P.O.P.', img: 'img/6fb858b4f3ed356b84e9f4c7986ce608.jpg', pos: 'top', alt: 'Pieza El Mundial no solo se ve, se vive con SuperGiros Atlántico', cliente: 'SuperGiros', anio: '2026', rol: 'Diseño de la campaña visual para las diferentes activaciones de la marca con sus productos', formatos: 'Volante · RRSS · vinilo para PDV · hablador', slots: [{ t: 'Volante La Jugada Ganadora', img: 'img/06a7cda709822114aa5aedaf14e92dd9.jpg', pos: 'top' }, { t: 'Post RRSS', img: 'img/6fb858b4f3ed356b84e9f4c7986ce608.jpg', pos: 'top' }, { t: 'Vinilo para PDV' }, { t: 'Activación en PDV', img: 'img/761ad2c16b245798f5a5148d915eb6e3.jpg', pos: 'center' }, { t: 'Activación en centro comercial', img: 'img/5cca764614ec9fe00e361bd720dd88a9.jpg', pos: 'center' }, { t: 'Hablador' }], name: 'La Jugada Mundialista', line: 'Campaña visual mundialista para activaciones en punto de venta y redes.' },
+        { r: '1deg', file: 'afiche_transmetro.png', bg: coral, on: T, area: 'P.O.P.', img: 'img/ee70e10afa0de6185024bb0d08fcb321.jpg', pos: 'center', alt: 'Afiche Recargar Transmetro ahora te devuelve dinero', cliente: 'SuperGiros × Transmetro', formatos: 'afiche · volante · banner', slots: [{ t: 'Afiche' }, { t: 'Volante frente' }, { t: 'Volante reverso' }, { t: 'Banner TMO' }, { t: 'Foto en punto de venta' }, { t: 'Story de apoyo' }], name: 'Recarga Transmetro', line: 'Afiche y volantes para explicar el cashback paso a paso.' },
+        { r: '-1.5deg', file: 'crm_beneficios.png', bg: rosa, on: T, area: 'RRSS · CRM', img: 'img/3d41177008cb5db237dc366d2adea1b0.jpg', pos: 'top', alt: 'Story Tu llave para ganar es registrar, Beneficios SuperGiros', cliente: 'SuperGiros', formatos: 'CRM · 7 piezas', slots: [{ t: 'Story' }, { t: 'Post' }, { t: 'Pieza 03' }, { t: 'Pieza 04' }, { t: 'Pieza 05' }, { t: 'Camiseta campaña' }], name: 'Beneficios SuperGiros', line: 'Campaña CRM para motivar el registro de clientes.' },
+        { r: '0.5deg', file: 'pauta_baloto_2026.png', bg: rosa, on: T, area: 'PAUTA DIGITAL', img: 'img/620c1bf6a8a9e3c9c25f845bf0eafb42.jpg', pos: 'top', alt: 'Pieza de pauta Jugar Baloto desde la APP SuperGiros', cliente: 'SuperGiros', formatos: 'pauta digital', slots: [{ t: 'Baloto' }, { t: 'Miloto' }, { t: 'BetPlay familia chance' }, { t: 'Story' }, { t: 'Post' }, { t: 'Mockup en la app' }], name: 'Pauta 2026 · Baloto', line: 'Contenido de pauta para juegos en la app.' },
+        { r: '-0.5deg', file: 'landing_unete.pdf', bg: lima, on: T, area: 'WEB + SEO', img: 'img/7edb378116e888610a0cb75581ed47c2.jpg', pos: 'top', alt: 'Landing Únete a la familia SuperGiros', cliente: 'SuperGiros', formatos: 'landing · formulario', slots: [{ t: 'Vista escritorio' }, { t: 'Vista móvil' }, { t: 'Formulario' }, { t: 'Landings CRM' }, { t: 'Antes / después' }, { t: 'Métricas' }], name: 'Landing de reclutamiento', line: 'Landing para captar nuevos asesores de la red.' },
+        { r: '1deg', file: 'media_venta.pptx', bg: azul, on: '#FFFFFF', area: 'COM. INTERNA', img: 'img/9b5bef5e4f156d342ebedcd6bdb07005.jpg', pos: 'center', alt: 'Portada Llegó diciembre con el incentivo de la Media Venta Comercial', cliente: 'SuperGiros · equipo comercial', formatos: 'presentación · piezas', slots: [{ t: 'Portada' }, { t: 'Slide 2' }, { t: 'Slide 3' }, { t: 'Slide 4' }, { t: 'Slide 5' }, { t: 'Pieza para WhatsApp' }], name: 'Media Venta Comercial', line: 'Campaña de incentivos para el equipo comercial.' }
+      ].map((p) => ({ ...p, anioTxt: p.anio || '[AÑO]', rolTxt: p.rol || '[TU ROL]', slots: (p.slots || []).map((sl) => ({ pos: 'center', ...sl, hasImg: !!sl.img, noImg: !sl.img })) }));
+    const ci = (this.state && typeof this.state.caso === 'number') ? this.state.caso : null;
+    const nP = projectsBase.length;
+    return {
+      violeta, coral, rosa, lima, azul, seleccion,
+      dock: [
+        { t: 'Ai', bg: T, on: '#FFFFFF' },
+        { t: 'Ps', bg: T, on: '#FFFFFF' },
+        { t: 'Fg', bg: violeta, on: '#FFFFFF' },
+        { t: 'Cv', bg: rosa, on: T },
+        { t: 'WP', bg: lima, on: T },
+        { t: 'SEO', bg: coral, on: T },
+        { t: 'in', bg: azul, on: '#FFFFFF' },
+        { t: '✦', bg: '#FFFFFF', on: T }
+      ],
+      folders: [
+        { t: 'Proyectos', x: '8%', y: '18%', r: '-4deg', href: '#proyectos' },
+        { t: 'CV.pdf', x: '14%', y: '58%', r: '3deg', href: '#' },
+        { t: 'Behance', x: '76%', y: '16%', r: '5deg', href: 'https://www.behance.net/valferrer_' },
+        { t: 'Linkedin', x: '82%', y: '46%', r: '-3deg', href: 'https://www.linkedin.com/in/valerie-ferrer/' },
+        { t: 'Instagram', x: '74%', y: '74%', r: '4deg', href: '#' },
+        { t: 'Notas-seo', x: '26%', y: '36%', r: '-6deg', href: '#' }
+      ],
+      navItems: [['sobre-mi', 'Sobre mí'], ['indice', 'Servicios'], ['proyectos', 'Proyectos'], ['proceso', 'Proceso'], ['contacto', 'Contacto']].map(([id, t]) => {
+        const on = ((this.state && this.state.nav) || null) === id;
+        return { href: '#' + id, t, current: on ? 'true' : 'false', bg: on ? '#FFFFFF' : 'transparent', fg: on ? '#15131A' : '#625F6B', fw: on ? '600' : '500', sh: on ? '0 2px 8px #15131A1F' : 'none', pick: () => this.setState({ nav: id }) };
+      }),
+      nav_proceso: () => this.setState({ nav: 'proceso' }),
+      marcasLoop: [...marcas, ...marcas],
+      stats: [
+        { n: '+3', t: 'años creando marcas, campañas y contenido', c: violeta, r: '-1deg' },
+        { n: '8', t: 'áreas de diseño: de branding a comunicación interna', c: coral, r: '1deg' },
+        { n: '+11', t: 'marcas y clientes en servicios, retail y moda', c: azul, r: '-0.5deg' },
+        { n: '+90', t: 'piezas entre redes, P.O.P., web e interna', c: '#15131A', r: '1.5deg' }
+      ],
+      etapas: [
+        { n: '01', t: 'brief', estado: 'punto de partida', c: '#15131A', on: '#FFFFFF', r: '-1deg', quote: 'Llevar la emoción del Mundial a los puntos SuperGiros y motivar más transacciones.', d: 'Objetivo: que los clientes vivan el Mundial con la marca y participen por premios.' },
+        { n: '02', t: 'key visual', estado: 'aprobado', c: lima, on: '#15131A', r: '1deg', img: 'img/6fb858b4f3ed356b84e9f4c7986ce608.jpg', pos: 'top', d: 'Concepto “El Mundial no solo se ve… ¡se vive!” en amarillo, azul y formas geométricas.' },
+        { n: '03', t: 'volante', estado: 'impreso', c: coral, on: '#15131A', r: '-0.5deg', img: 'img/06a7cda709822114aa5aedaf14e92dd9.jpg', pos: 'top', d: 'La Jugada Ganadora: mecánica, aliados y premios explicados en una sola pieza.' },
+        { n: '04', t: 'p.o.p.', estado: 'producido', c: rosa, on: '#15131A', r: '1deg', quote: 'Vinilo para PDV y hablador para llevar la campaña al punto de venta.', d: 'Material P.O.P. adaptado de la línea gráfica mundialista.' },
+        { n: '05', t: 'activación', estado: 'en vivo', c: azul, on: '#FFFFFF', r: '-1deg', img: 'img/761ad2c16b245798f5a5148d915eb6e3.jpg', pos: 'center', d: 'Las piezas aplicadas en la activación con el equipo de la marca.' },
+        { n: '06', t: 'en la calle', estado: 'en vivo', c: azul, on: '#FFFFFF', r: '0.5deg', img: 'img/5cca764614ec9fe00e361bd720dd88a9.jpg', pos: 'center', d: 'El stand mundialista funcionando en centro comercial.' }
+      ].map((e) => ({ pos: 'center', ...e, hasImg: !!e.img, noImg: !e.img })),
+      verCasoJugada: () => this.setState({ caso: 2, nav: 'proyectos' }),
+      nav_sobre_mi: () => this.setState({ nav: 'sobre-mi' }), nav_indice: () => this.setState({ nav: 'indice' }), nav_proyectos: () => this.setState({ nav: 'proyectos' }), nav_contacto: () => this.setState({ nav: 'contacto' }),
+      skillAreas: [
+        ['Redes sociales', 5, 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z'],
+        ['Medios digitales', 4, 'M3 5h18v11H3z M8 20h8 M12 16v4'],
+        ['Ilustración', 4, 'M4 20l4-1 11-11-3-3L5 16z M14 6l3 3'],
+        ['Diseño web', 4, 'M3 5h18v14H3z M3 9h18 M6.5 7h.01 M9.5 7h.01'],
+        ['Diseño editorial', 3, 'M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2 M8 7h7 M8 11h5'],
+        ['Marketing B2B / B2C', 4, 'M4 19h16 M6 15l4-4 3 3 6-6 M15 8h4v4']
+      ].map(([t, lvl, icon], i) => ({ t, icon, tint: [rosa, seleccion, lima, '#FFE14D', '#F8CB90', '#BDEACD'][i] + '', aria: t + ': nivel ' + lvl + ' de 5', bars: [1, 2, 3, 4, 5].map((n) => ({ h: (8 + n * 4) + 'px', bg: n <= lvl ? violeta : '#E4E2EA' })) })),
+      skillTools: [
+        ['Ps', 'Photoshop', 0.9, azul], ['Ai', 'Illustrator', 0.9, coral], ['Fg', 'Figma', 0.8, violeta], ['Cc', 'CapCut', 0.75, '#15131A'],
+        ['Pc', 'Procreate', 0.7, rosa], ['Lr', 'Lightroom', 0.75, '#3BA7E0'], ['Sh', 'Shopify', 0.6, '#5BAA4A']
+      ].map(([ab, t, v, c]) => ({ ab, t, c, aria: t + ': dominio ' + (v >= 0.85 ? 'muy alto' : v >= 0.7 ? 'alto' : 'intermedio'), dash: (v * 157.1).toFixed(1) + ' 157.1' })),
+      skillOther: ['Notion', 'B2Chat', 'Miro', 'Canva', 'Mercado Libre', 'Funnelish', 'WordPress', 'Contenido B2C y B2B', 'Proactiva', 'Atenta al detalle'].map((t, i) => ({ t, bg: ['#FFD3DD', '#CFE1FF', '#E9F7B5', '#FFE9B8', '#E4DCFF'][i % 5] })),
+      scrollPrev: () => { const el = document.getElementById('fila-proyectos'); if (el) el.scrollBy({ left: -388, behavior: 'smooth' }); },
+      scrollNext: () => { const el = document.getElementById('fila-proyectos'); if (el) el.scrollBy({ left: 388, behavior: 'smooth' }); },
+      noCase: ci === null, hasCase: ci !== null, caso: ci !== null ? projectsBase[ci] : {}, closeCase: () => this.setState({ caso: null }), nextCase: () => this.setState({ caso: ((ci ?? 0) + 1) % nP }), prevCase: () => this.setState({ caso: ((ci ?? 0) - 1 + nP) % nP }),
+      noOpen: !open, indiceL: indice.slice(0, 4), indiceR: indice.slice(4),
+      indice, hasOpen: !!open, open: open || {}, close: () => this.setState({ abierta: null }),
+      projects: projectsBase.map((p, i) => ({ ...p, meta: p.area.toLowerCase() + (p.anio ? ' · ' + p.anio : ''), pick: () => this.setState({ caso: i }) })), 
+      steps: [
+        { n: '25%', t: 'descubrir', d: 'Brief, marca, público y un objetivo medible.', tag: 'BRIEF · REFERENTES' },
+        { n: '50%', t: 'conceptualizar', d: 'Moodboard y rutas creativas con su porqué.', tag: 'MOODBOARD · BOCETOS' },
+        { n: '75%', t: 'diseñar', d: 'Sistema visual, piezas y artes finales.', tag: 'ILLUSTRATOR · PHOTOSHOP · FIGMA' },
+        { n: '100%', t: 'publicar y medir', d: 'Lanzamiento en web y redes, SEO y resultados.', tag: 'WORDPRESS · CAPCUT · CANVA' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
